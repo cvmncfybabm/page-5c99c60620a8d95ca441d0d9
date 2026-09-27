@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://b.vszsa.cn/sitemap.xml
